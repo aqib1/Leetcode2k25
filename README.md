@@ -668,6 +668,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/aqib1/Leetcode2k25/tree/master/0075-sort-colors) |
 | [0976-largest-perimeter-triangle](https://github.com/aqib1/Leetcode2k25/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
 |  |
@@ -698,4 +699,8 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/aqib1/Leetcode2k25/tree/master/0127-word-ladder) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/aqib1/Leetcode2k25/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
