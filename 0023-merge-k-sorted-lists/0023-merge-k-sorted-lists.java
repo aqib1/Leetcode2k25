@@ -10,24 +10,24 @@
  */
 class Solution {
     public ListNode mergeKLists(ListNode[] lists) {
-        var minHeap = new PriorityQueue<ListNode>(Comparator.comparingInt(l -> l.val));
+        ListNode res = new ListNode();
+        var minHeap = new PriorityQueue<ListNode>(
+                Comparator.comparingInt(l -> l.val)
+        );
 
-        for(ListNode node: lists)
-            if(node != null)
-                minHeap.offer(node);
+        for(var li: lists)
+            if(li != null)
+                minHeap.offer(li);
 
-        var response = new ListNode();
-        var ptr = response;
-
-        while(!minHeap.isEmpty()) {
-            var curr = minHeap.poll();
-            if(curr.next != null) {
-                minHeap.offer(curr.next);
-            }
-            ptr.next = curr;
+        var ptr = res;
+        while (!minHeap.isEmpty()) {
+            var node = minHeap.poll();
+            ptr.next = node;
             ptr = ptr.next;
+            if(node.next != null)
+                minHeap.offer(node.next);
         }
 
-        return response.next;
+        return res.next;
     }
 }
