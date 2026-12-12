@@ -1,14 +1,19 @@
 class Solution {
+
+    // Time complexity O(nLogK) where n is numbers from nums, and k are top k values.
+    // Space complexity O(K)
     public int findKthLargest(int[] nums, int k) {
-        var minHeap = new PriorityQueue<Integer>();
-        for (int i : nums) {
-            if (k-- > 0)
-                minHeap.offer(i); // 2, 3, 5
-            else if (!minHeap.isEmpty() && i > minHeap.peek()) {
+        if (Objects.isNull(nums) || nums.length == 0)
+            throw new IllegalArgumentException();
+        var minHeap = new PriorityQueue<Integer>(k);
+        for (int num : nums) {
+            if (minHeap.isEmpty() || --k > 0) {
+                minHeap.offer(num);
+            } else if (num > minHeap.peek()) {
                 minHeap.poll();
-                minHeap.offer(i);
+                minHeap.offer(num);
             }
         }
-        return minHeap.isEmpty() ? Integer.MIN_VALUE : minHeap.poll();
+        return minHeap.isEmpty() ? -1 : minHeap.poll();
     }
 }
