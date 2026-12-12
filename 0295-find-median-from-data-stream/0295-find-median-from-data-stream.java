@@ -1,5 +1,6 @@
 class MedianFinder {
 
+    // Space complexity O(n) 
     private final Queue<Integer> minHeap;
     private final Queue<Integer> maxHeap;
 
@@ -8,6 +9,7 @@ class MedianFinder {
         this.maxHeap = new PriorityQueue<>(Collections.reverseOrder());
     }
 
+    // Time complexity OLog(n)
     public void addNum(int num) {
         this.maxHeap.offer(num);
         this.minHeap.offer(this.maxHeap.poll());
@@ -16,6 +18,7 @@ class MedianFinder {
         }
     }
 
+    // Time complexity O(1)
     public double findMedian() {
         if(!minHeap.isEmpty() && minHeap.size() == maxHeap.size()) {
             return (minHeap.peek() + maxHeap.peek()) / 2.0;
