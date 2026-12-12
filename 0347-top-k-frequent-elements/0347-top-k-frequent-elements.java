@@ -1,4 +1,6 @@
 class Solution {
+    // Time complexity O(nLogn)
+    // Space complexity O(n)
     public int[] topKFrequent(int[] nums, int k) {
          var maxHeap = new PriorityQueue<Map.Entry<Integer, Integer>>(
                 (a, b) -> Integer.compare(b.getValue(), a.getValue())
