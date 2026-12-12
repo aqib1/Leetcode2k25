@@ -405,6 +405,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/aqib1/Leetcode2k25/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/aqib1/Leetcode2k25/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/aqib1/Leetcode2k25/tree/master/0389-find-the-difference) |
+| [0398-random-pick-index](https://github.com/aqib1/Leetcode2k25/tree/master/0398-random-pick-index) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/aqib1/Leetcode2k25/tree/master/0523-continuous-subarray-sum) |
@@ -435,6 +436,7 @@
 | [0189-rotate-array](https://github.com/aqib1/Leetcode2k25/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/aqib1/Leetcode2k25/tree/master/0224-basic-calculator) |
 | [0384-shuffle-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/aqib1/Leetcode2k25/tree/master/0398-random-pick-index) |
 | [0445-add-two-numbers-ii](https://github.com/aqib1/Leetcode2k25/tree/master/0445-add-two-numbers-ii) |
 | [0523-continuous-subarray-sum](https://github.com/aqib1/Leetcode2k25/tree/master/0523-continuous-subarray-sum) |
 | [0670-maximum-swap](https://github.com/aqib1/Leetcode2k25/tree/master/0670-maximum-swap) |
@@ -728,4 +730,9 @@
 |  |
 | ------- |
 | [0384-shuffle-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/aqib1/Leetcode2k25/tree/master/0398-random-pick-index) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/aqib1/Leetcode2k25/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
