@@ -43,6 +43,7 @@
 | [0347-top-k-frequent-elements](https://github.com/aqib1/Leetcode2k25/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/aqib1/Leetcode2k25/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/aqib1/Leetcode2k25/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0384-shuffle-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0384-shuffle-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/aqib1/Leetcode2k25/tree/master/0485-max-consecutive-ones) |
@@ -433,6 +434,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/aqib1/Leetcode2k25/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/aqib1/Leetcode2k25/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/aqib1/Leetcode2k25/tree/master/0224-basic-calculator) |
+| [0384-shuffle-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0384-shuffle-an-array) |
 | [0445-add-two-numbers-ii](https://github.com/aqib1/Leetcode2k25/tree/master/0445-add-two-numbers-ii) |
 | [0523-continuous-subarray-sum](https://github.com/aqib1/Leetcode2k25/tree/master/0523-continuous-subarray-sum) |
 | [0670-maximum-swap](https://github.com/aqib1/Leetcode2k25/tree/master/0670-maximum-swap) |
@@ -517,6 +519,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/aqib1/Leetcode2k25/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/aqib1/Leetcode2k25/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aqib1/Leetcode2k25/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0384-shuffle-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0384-shuffle-an-array) |
 | [0677-map-sum-pairs](https://github.com/aqib1/Leetcode2k25/tree/master/0677-map-sum-pairs) |
 | [0816-design-hashset](https://github.com/aqib1/Leetcode2k25/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/aqib1/Leetcode2k25/tree/master/0817-design-hashmap) |
@@ -721,4 +724,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/aqib1/Leetcode2k25/tree/master/0075-sort-colors) |
+## Randomized
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/aqib1/Leetcode2k25/tree/master/0384-shuffle-an-array) |
 <!---LeetCode Topics End-->
