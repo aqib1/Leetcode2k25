@@ -1,5 +1,8 @@
 class Solution {
 
+    // Space O(n)
+    // Time O(n)
+
     private int[] nums;
     private int[] original;
 
